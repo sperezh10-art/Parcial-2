@@ -14,9 +14,12 @@ import java.sql.*;
 import DAO.peliculaDao:
 
 public class peliculaControlador {
+    private final peliculaControlador controlador = new peliculaControlador();
+
     
     public boolean insertar(Pelicula pel) {
-        Pelicula pel = new Pelicula(int id, String titulo, String director, )
+        peliculaDao pel = new peliculaDao(id, titulo,director,estreno,duracion,genero,idioma,descripcion,recaudacioncarnet,stock);
+        return DAO.guardar(pel);
     }
     
 }
